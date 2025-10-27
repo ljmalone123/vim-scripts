@@ -8,6 +8,9 @@ yank.py        takes a module declaration and converts it to a module instantiat
 In you vimrc file
 
 nnoremap ,a :py3file align_paren.py<CR>
+
 nnoremap ,y :py3file yank.py<CR>
+
 nnoremap ,p :put =get(g:,'verilog_instance')<CR>
+
 
